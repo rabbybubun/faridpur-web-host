@@ -36,8 +36,12 @@ $_SESSION['fwh_name'] = trim(($client['firstname'] ?? '') . ' ' . ($client['last
 $_SESSION['fwh_email'] = $client['email'];
 $_SESSION['fwh_company'] = $client['companyname'] ?? '';
 $_SESSION['uid'] = $client['id'];
+$_SESSION['cid'] = $client['id'];
+$_SESSION['fwh_user_id'] = $client['id'];
 $_SESSION['upw'] = '1';
 $_SESSION['fwh_impersonated_by_admin'] = (int)($_SESSION['fwh_admin_id'] ?? 1);
+$_SESSION['fwh_impersonated_client_name'] = $_SESSION['fwh_name'];
+Auth::persistCustomSession();
 
 // Log admin action into activity log if table exists
 try {

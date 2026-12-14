@@ -381,6 +381,19 @@ class Layout
     </style>
 </head>
 <body>
+<?php if (!empty($_SESSION['fwh_impersonated_by_admin']) && Auth::isAdminLoggedIn()): ?>
+<!-- Admin impersonation bar: always visible while viewing as a client -->
+<div style="background:#0f172a;color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13.5px;position:relative;z-index:1200;">
+    <span><i class="fas fa-user-shield" style="color:#38bdf8;"></i>
+        Viewing as client: <strong><?= htmlspecialchars($_SESSION['fwh_impersonated_client_name'] ?? $_SESSION['fwh_name'] ?? 'Client') ?></strong>
+        <?php if (!empty($_SESSION['fwh_client_id'])): ?>(#<?= (int)$_SESSION['fwh_client_id'] ?>)<?php endif; ?>
+    </span>
+    <span style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="/clientarea.php" style="background:rgba(255,255,255,.12);color:#fff;text-decoration:none;padding:7px 14px;border-radius:6px;font-weight:700;">Client Profile</a>
+        <a href="/admin/clientsummary.php?id=<?= (int)($_SESSION['fwh_client_id'] ?? 0) ?>" style="background:#1b5eaf;color:#fff;text-decoration:none;padding:7px 14px;border-radius:6px;font-weight:800;"><i class="fas fa-arrow-left"></i> Back to Admin</a>
+    </span>
+</div>
+<?php endif; ?>
 
 <!-- 1. Top Notice Green Marquee Ticker -->
 <div class="fwh-top-ticker-bar">

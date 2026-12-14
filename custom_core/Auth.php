@@ -10,8 +10,71 @@ use PDO;
 
 class Auth
 {
+    /** Session keys owned by the custom FWH admin/client portal. */
+    private static function customSessionKeys(): array
+    {
+        return [
+            'fwh_admin_id', 'fwh_admin_username', 'fwh_admin_email', 'fwh_admin_role',
+            'fwh_user_id', 'fwh_client_id', 'fwh_name', 'fwh_email', 'fwh_company',
+            'fwh_impersonated_by_admin', 'fwh_impersonated_client_name',
+            'uid', 'cid', 'upw', 'adminid',
+        ];
+    }
+
+    private static function startCustomSession(): void
+    {
+        if (session_status() !== PHP_SESSION_NONE) {
+            return;
+        }
+        // One shared session for /admin/* and the client area: the cookie
+        // MUST use path=/ or an admin login under /admin/ is never sent to
+        // /viewinvoice.php or /clientarea.php (login redirect bug).
+        $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+            || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+        session_set_cookie_params([
+            'lifetime' => 0,
+            'path' => '/',
+            'secure' => $https,
+            'httponly' => true,
+            'samesite' => 'Lax',
+        ]);
+        session_start();
+        // Drop any legacy duplicate cookie scoped to /admin so the browser
+        // stops sending two different PHPSESSID values.
+        if (strpos($_SERVER['SCRIPT_NAME'] ?? '', '/admin/') !== false && !headers_sent()) {
+            setcookie(session_name(), '', [
+                'expires' => time() - 3600,
+                'path' => '/admin',
+                'secure' => $https,
+                'httponly' => true,
+                'samesite' => 'Lax',
+            ]);
+        }
+    }
+
     public static function initSession(): void
     {
+        static $initialized = false;
+        if ($initialized) {
+            if (session_status() === PHP_SESSION_NONE) {
+                self::startCustomSession();
+            }
+            return;
+        }
+        $initialized = true;
+
+        // Start/read the custom session FIRST and snapshot its auth keys.
+        // WHMCS init.php starts its own session and replaces $_SESSION,
+        // which used to wipe the admin login (invoice View -> login page)
+        // and the login-as-client impersonation (no profile/back bar).
+        self::startCustomSession();
+        $snapshot = [];
+        foreach (self::customSessionKeys() as $key) {
+            if (isset($_SESSION[$key])) {
+                $snapshot[$key] = $_SESSION[$key];
+            }
+        }
+
         if (PHP_SAPI !== 'cli' && !defined('WHMCS') && strpos($_SERVER['SCRIPT_NAME'] ?? '', '/admin/') === false) {
             if (!defined('CLIENTAREA')) {
                 define('CLIENTAREA', true);
@@ -21,8 +84,55 @@ class Auth
                 require_once $whmcsInit;
             }
         }
+
         if (session_status() === PHP_SESSION_NONE) {
-            session_start();
+            self::startCustomSession();
+        }
+        // Restore custom auth keys over whatever WHMCS init left behind.
+        foreach ($snapshot as $key => $value) {
+            $_SESSION[$key] = $value;
+        }
+    }
+
+    /**
+     * Persist current custom auth keys into the shared PHPSESSID session so
+     * admin and client-area pages see the same login/impersonation state,
+     * even when WHMCS init switched the active session.
+     */
+    public static function persistCustomSession(): void
+    {
+        if (PHP_SAPI === 'cli' || session_status() !== PHP_SESSION_ACTIVE) {
+            return;
+        }
+        if (session_name() === 'PHPSESSID') {
+            return; // already the shared session
+        }
+        $values = [];
+        foreach (self::customSessionKeys() as $key) {
+            if (isset($_SESSION[$key])) {
+                $values[$key] = $_SESSION[$key];
+            }
+        }
+        $activeName = session_name();
+        $activeId = session_id();
+        session_write_close();
+        session_name('PHPSESSID');
+        if (!empty($_COOKIE['PHPSESSID'])) {
+            session_id($_COOKIE['PHPSESSID']);
+        }
+        self::startCustomSession();
+        foreach (self::customSessionKeys() as $key) {
+            unset($_SESSION[$key]);
+        }
+        foreach ($values as $key => $value) {
+            $_SESSION[$key] = $value;
+        }
+        session_write_close();
+        session_name($activeName);
+        session_id($activeId);
+        self::startCustomSession();
+        foreach ($values as $key => $value) {
+            $_SESSION[$key] = $value;
         }
     }
 
@@ -306,8 +416,10 @@ class Auth
             $_SESSION['uid'],
             $_SESSION['cid'],
             $_SESSION['upw'],
-            $_SESSION['fwh_impersonated_by_admin']
+            $_SESSION['fwh_impersonated_by_admin'],
+            $_SESSION['fwh_impersonated_client_name']
         );
+        self::persistCustomSession();
     }
 
     public static function loginAdmin(string $username, string $password): array
@@ -347,6 +459,7 @@ class Auth
                 $_SESSION['fwh_admin_username'] = $admin['username'];
                 $_SESSION['fwh_admin_email'] = $admin['email'];
                 $_SESSION['fwh_admin_role'] = $admin['roleid'];
+                self::persistCustomSession();
 
                 return ['success' => true, 'admin' => $admin];
             }
@@ -420,6 +533,7 @@ class Auth
             $_SESSION['fwh_admin_role'],
             $_SESSION['adminid']
         );
+        self::persistCustomSession();
     }
 
     public static function is2FAEnabled($clientId = null): bool
