@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 50" width="170" height="50">
+  <!-- Spiral Icon -->
+  <g transform="translate(10, 10)">
+    <circle cx="15" cy="15" r="14" fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="20 4"/>
+    <circle cx="15" cy="15" r="9" fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="14 3"/>
+    <circle cx="15" cy="15" r="4" fill="#475569"/>
+  </g>
+  <!-- Text -->
+  <text x="48" y="32" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="700" fill="#334155" letter-spacing="-0.5">Cloud<tspan font-weight="400" fill="#64748b">Linux</tspan></text>
+</svg>

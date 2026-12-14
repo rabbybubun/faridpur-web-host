@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60">
+  <defs>
+    <linearGradient id="cloudGradWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="pulseGradWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d084" />
+      <stop offset="100%" stop-color="#ffb703" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Cloud & Server Node Icon -->
+  <g transform="translate(4, 6)">
+    <rect x="0" y="0" width="46" height="46" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+    
+    <!-- Stylized Cloud Path -->
+    <path d="M15 28.5 A 5 5 0 0 1 20 23 A 7.5 7.5 0 0 1 33 21.5 A 5.5 5.5 0 0 1 35 32 L 15 32 A 3.5 3.5 0 0 1 15 28.5 Z" fill="#ffffff" />
+    
+    <!-- Lightning Bolt -->
+    <path d="M23 17 L19 26 L24 26 L21 34 L29 24 L24 24 Z" fill="url(#pulseGradWhite)" />
+    
+    <!-- Status Dot -->
+    <circle cx="36" cy="12" r="3" fill="#00d084" stroke="#0c3366" stroke-width="1.5" />
+  </g>
+  
+  <!-- Typography -->
+  <g transform="translate(60, 26)">
+    <text font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" fill="#ffffff" letter-spacing="-0.5">FARIDPUR</text>
+    <text x="108" font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="20" fill="#93c5fd" letter-spacing="-0.5">WEB</text>
+    <text x="156" font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" fill="#00d084" letter-spacing="-0.5">HOST</text>
+  </g>
+  <g transform="translate(62, 42)">
+    <text font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="600" font-size="8.5" fill="#cbd5e1" letter-spacing="1.5">ULTRA-FAST CPANEL WEB HOSTING</text>
+  </g>
+</svg>

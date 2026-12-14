@@ -1,0 +1,12 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-addons",
+  "name": "BdwebsReseller",
+  "license": "proprietary",
+  "category": "domains",
+  "description": {
+    "name": "BdwebsReseller",
+    "tagline": "",
+    "long": "Bdwebs Domain Reseller Module 1.0.2"
+  }
+}

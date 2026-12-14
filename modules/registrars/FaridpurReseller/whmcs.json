@@ -1,0 +1,12 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-addons",
+    "name": "FaridpurReseller",
+    "license": "proprietary",
+    "category": "domains",
+    "description": {
+        "name": "Faridpur Web Host Reseller",
+        "tagline": "Official Domain Reseller Module for WHMCS",
+        "long": "Automated domain registration, transfer, renewal, and DNS management directly connected to Faridpur Web Host wholesale reseller pricing engine."
+    }
+}

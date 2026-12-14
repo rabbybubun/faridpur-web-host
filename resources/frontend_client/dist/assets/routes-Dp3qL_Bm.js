@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/Page-B1-HB4m0.js","assets/index-wa7R0xTG.js","assets/index-DVKxsFBr.css","assets/UText.vue_vue_type_script_setup_true_lang-yADjyyz7.js","assets/CartTotals.vue_vue_type_script_setup_true_lang-CMjK3OdP.js"])))=>i.map(i=>d[i]);
+import{_ as e}from"./index-wa7R0xTG.js";const t=[{path:"domains/register",name:"DomainRegister",component:()=>e(()=>import("./Page-B1-HB4m0.js"),__vite__mapDeps([0,1,2,3,4]))}];export{t as default};

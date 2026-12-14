@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60">
+  <defs>
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b5eaf" />
+      <stop offset="100%" stop-color="#00d084" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d084" />
+      <stop offset="100%" stop-color="#ffb703" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Cloud & Server Node Icon -->
+  <g transform="translate(4, 6)">
+    <!-- Glow/Shadow backing -->
+    <rect x="2" y="2" width="46" height="46" rx="14" fill="#1b5eaf" opacity="0.08" />
+    <rect x="0" y="0" width="46" height="46" rx="14" fill="url(#cloudGrad)" />
+    
+    <!-- Stylized Cloud Path -->
+    <path d="M15 28.5 A 5 5 0 0 1 20 23 A 7.5 7.5 0 0 1 33 21.5 A 5.5 5.5 0 0 1 35 32 L 15 32 A 3.5 3.5 0 0 1 15 28.5 Z" fill="#ffffff" />
+    
+    <!-- Lightning / Speed Bolt -->
+    <path d="M23 17 L19 26 L24 26 L21 34 L29 24 L24 24 Z" fill="url(#pulseGrad)" />
+    
+    <!-- Server Status Dot -->
+    <circle cx="36" cy="12" r="3" fill="#00d084" stroke="#ffffff" stroke-width="1.5" />
+  </g>
+  
+  <!-- Typography -->
+  <g transform="translate(60, 26)">
+    <text font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" fill="#0c3366" letter-spacing="-0.5">FARIDPUR</text>
+    <text x="108" font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="20" fill="#1b5eaf" letter-spacing="-0.5">WEB</text>
+    <text x="156" font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" fill="#00d084" letter-spacing="-0.5">HOST</text>
+  </g>
+  <g transform="translate(62, 42)">
+    <text font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="600" font-size="8.5" fill="#64748b" letter-spacing="1.5">ULTRA-FAST CPANEL WEB HOSTING</text>
+  </g>
+</svg>

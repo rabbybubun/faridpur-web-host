@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 50" width="175" height="50">
+  <g transform="translate(10, 11)">
+    <circle cx="14" cy="14" r="13" fill="none" stroke="#475569" stroke-width="2.2"/>
+    <path d="M4 14 L10 8 L18 20 L24 14" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <text x="44" y="26" font-family="'Inter', sans-serif" font-size="13.5" font-weight="800" fill="#1e293b" letter-spacing="0.5">SPAM EXPERTS</text>
+  <text x="45" y="36" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#94a3b8" letter-spacing="0.8">SIMPLY SPAM FREE</text>
+</svg>

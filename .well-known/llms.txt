@@ -1,0 +1,59 @@
+# Faridpur Web Host
+
+> Faridpur Web Host (ফরিদপুর ওয়েব হোস্ট) is a premier cloud web hosting and domain registration provider based in Faridpur, Bangladesh (https://faridpurwebhost.com). It offers ultra-fast NVMe SSD hosting, cPanel hosting, BDIX-connected hosting, e-commerce web hosting, domain registration, and automated WHMCS domain reseller APIs with 24/7 bilingual support (Bangla & English) and instant local payments via bKash, Nagad, Rocket, and international credit cards. Last automated index: 2026-12-14 20:30:01 +06.
+
+## Core Products & Services
+
+- [Web Hosting](https://faridpurwebhost.com/web-hosting.php): Ultra-fast NVMe SSD web hosting powered by cPanel, LiteSpeed Web Server, automated backups (3 backups per week), Imunify360 AI Security real-time protection, and free global CDN.
+- [NVMe Cloud Web Hosting](https://faridpurwebhost.com/web-hosting.php): Optimized hosting for WooCommerce and online stores in Bangladesh. 2 CPU Cores, 4 GB RAM, 5 Mailboxes/site, LiteSpeed Cache, dedicated resources, free SSL certificates, and 99.9% uptime.
+- [Domain Registration](https://faridpurwebhost.com/domain.php): Real-time domain registration, domain availability search, and domain transfer for .com, .net, .org, .info, .xyz, and local .bd domains.
+- [Domain Reseller Program](https://faridpurwebhost.com/reseller_domain_pricing.php): Turnkey domain reseller system with automated WHMCS module integration, 22% reseller discount, automated balance reload, and instant domain provisioning API.
+- [Free Network & Webmaster Tools](https://faridpurwebhost.com/tools.php): Comprehensive suite of 25+ free utilities for webmasters, developers, and system administrators.
+
+## Free Webmaster & Diagnostic Utilities
+
+- [Free SSL Certificate Checker](https://faridpurwebhost.com/ssl-checker.php): Verify SSL/TLS certificate validity, expiry countdown, issuer chain, and protocol security for any domain.
+- [Global DNS Record Lookup](https://faridpurwebhost.com/dns-lookup.php): Query A, AAAA, MX, CNAME, TXT, NS, and SOA records across multiple worldwide nameservers.
+- [Domain WHOIS Lookup](https://faridpurwebhost.com/whois.php): Inspect domain registrar information, creation and expiration dates, status codes, and name servers.
+- [IP Address & Geolocation Lookup](https://faridpurwebhost.com/ip-lookup.php): Detect visitor IP, hostname, ASN, ISP, country, and location details.
+- [HTTP Status Code & Header Checker](https://faridpurwebhost.com/http-status.php): Check HTTP response codes (200, 301, 302, 404, 500) and security headers.
+- [Ping & Latency Tester](https://faridpurwebhost.com/ping-test.php): Test server response time, packet loss, and latency from Bangladesh and global endpoints.
+- [Website Speed & TTFB Tester](https://faridpurwebhost.com/speed-test.php): Measure Time to First Byte (TTFB), page load time, and asset download speeds.
+- [Port Availability Scanner](https://faridpurwebhost.com/port-checker.php): Verify open ports (21 FTP, 22 SSH, 80 HTTP, 443 HTTPS, 3306 MySQL, 587 SMTP).
+- [SEO & Webmaster Audit](https://faridpurwebhost.com/seo-checker.php): Comprehensive website SEO performance, meta tags, and mobile accessibility inspection.
+- [Security Headers Analyzer](https://faridpurwebhost.com/security-headers.php): Inspect HSTS, CSP, X-Frame-Options, and X-Content-Type-Options.
+- [DNS Propagation Checker](https://faridpurwebhost.com/dns-propagation.php): Real-time DNS propagation test across 20+ global DNS resolvers.
+- [Domain Availability Search](https://faridpurwebhost.com/domain-availability.php): Multi-TLD instant availability check for registration.
+- [Domain Name Generator (AI)](https://faridpurwebhost.com/domain-generator.php): Smart AI-assisted brandable name suggestions for startups.
+- [SSL Expiry Date Monitor](https://faridpurwebhost.com/ssl-expiry.php): Calculate exact days remaining before SSL certificate renewal.
+- [Website Uptime Checker](https://faridpurwebhost.com/uptime-checker.php): Live server reachability and latency check.
+- [Spam & Blacklist Checker](https://faridpurwebhost.com/blacklist-checker.php): Query 50+ DNSBL and RBL blacklists to ensure email deliverability.
+- [Email Health & MX Lookup](https://faridpurwebhost.com/email-health.php): Verify MX, SPF, DKIM, and DMARC DNS records for domains.
+- [Technology Stack Detector](https://faridpurwebhost.com/tech-stack.php): Detect CMS, web server, caching engines, and frameworks on any website.
+- [Redirect & 301 Tracker](https://faridpurwebhost.com/redirect-checker.php): Trace HTTP redirect hops and destination URLs.
+- [Robots.txt Validator](https://faridpurwebhost.com/robots-checker.php): Validate syntax and directives in robots.txt.
+- [Sitemap XML Validator](https://faridpurwebhost.com/sitemap-checker.php): Check XML sitemap integrity and URL accessibility.
+- [Hosting IP & Reverse IP](https://faridpurwebhost.com/hosting-ip.php): Find hosting server IP address and neighboring domains.
+- [MX Mail Server Lookup](https://faridpurwebhost.com/mx-lookup.php): Lookup priority MX mail server hostnames and IPs.
+- [HTTP Headers Inspector](https://faridpurwebhost.com/headers.php): Full HTTP response header examination and server fingerprinting.
+- [Network Traceroute](https://faridpurwebhost.com/traceroute.php): Map routing hops and network latency between nodes.
+
+## Key Infrastructure & Guarantees
+
+- **Hardware**: Enterprise Pure NVMe SSD drives with RAID-10 redundancy.
+- **Web Server**: LiteSpeed Enterprise Web Server with LSCache for WordPress and WooCommerce.
+- **Security**: Imunify360 AI Security featuring automated AI malware removal, WAF, and real-time firewall defense.
+- **Data Protection**: 3 automated off-site backups per week included with all hosting packages.
+- **Network**: BDIX connectivity for ultra-low latency in Bangladesh + Free Cloudflare Global CDN integration.
+- **Uptime**: 99.9% network uptime SLA guarantee.
+- **Payment Methods**: bKash, Nagad, Rocket, Upay, Local Bangladeshi Bank Transfer, Visa, MasterCard, and American Express.
+- **Support**: 24/7/365 dedicated technical assistance in Bengali (বাংলা) and English via live chat, WhatsApp, and support tickets.
+
+## Location & Contact
+
+- **Provider**: Faridpur Web Host (ফরিদপুর ওয়েব হোস্ট)
+- **Headquarters**: Faridpur, Dhaka Division, Bangladesh
+- **Website**: https://faridpurwebhost.com
+- **Client Portal**: https://faridpurwebhost.com/clientarea.php
+- **Knowledgebase**: https://faridpurwebhost.com/index.php?rp=/knowledgebase
+- **Email**: support@faridpurwebhost.com / info@faridpurwebhost.com

@@ -1,0 +1,5 @@
+name: "Faridpur FastyCloud"
+description: "Premium High-Performance FastyCloud-Inspired WHMCS Theme for Faridpur Web Host with Lagom Theme Manager"
+author: "Faridpur Web Host"
+config:
+    parent: twenty-one

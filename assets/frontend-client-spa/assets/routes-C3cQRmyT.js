@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/Page-uLaf3k3p.js","assets/UText.vue_vue_type_script_setup_true_lang-yADjyyz7.js","assets/index-wa7R0xTG.js","assets/index-DVKxsFBr.css","assets/CartTotals.vue_vue_type_script_setup_true_lang-CMjK3OdP.js"])))=>i.map(i=>d[i]);
+import{_ as t}from"./index-wa7R0xTG.js";const r=[{path:"cart",name:"Cart",component:()=>t(()=>import("./Page-uLaf3k3p.js"),__vite__mapDeps([0,1,2,3,4]))}];export{r as default};

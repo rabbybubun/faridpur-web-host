@@ -1,0 +1,86 @@
+# WHMCS Standard Rewrite Rules with Faridpur Web Host Routes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Canonical Domain & Legacy 301 Redirects
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.faridpurwebhost\.com$ [NC]
+RewriteRule ^(.*)$ https://faridpurwebhost.com/$1 [R=301,L]
+
+RewriteRule ^ecommerce-hosting\.php$ https://faridpurwebhost.com/web-hosting.php [R=301,L,NC]
+RewriteRule ^domain-checker\.php$ https://faridpurwebhost.com/domain.php [R=301,L,NC]
+RewriteCond %{THE_REQUEST} \s/+index\.php\s [NC]
+RewriteRule ^index\.php$ https://faridpurwebhost.com/ [R=301,L]
+
+# Whitelabeled Webmail Portal
+RewriteRule ^webmail/?$ ./webmail.php [L,NC,QSA]
+
+# Announcements
+RewriteRule ^announcements/([0-9]+)/[a-zA-Z0-9-]+.html$ ./announcements.php?id=$1 [L,NC]
+RewriteRule ^announcements$ ./announcements.php [L,NC]
+
+# Downloads
+RewriteRule ^downloads/([0-9]+)/([^/]*)$ ./downloads.php?action=displaycat&catid=$1 [L,NC]
+RewriteRule ^downloads$ ./downloads.php [L,NC]
+
+# Knowledgebase
+RewriteRule ^knowledgebase/([0-9]+)/[a-zA-Z0-9-]+.html$ ./knowledgebase.php?action=displayarticle&id=$1 [L,NC]
+RewriteRule ^knowledgebase/([0-9]+)/([^/]*)$ ./knowledgebase.php?action=displaycat&catid=$1 [L,NC]
+RewriteRule ^knowledgebase$ ./knowledgebase.php [L,NC]
+
+# OpenID
+RewriteRule ^oauth/v(\d+)/openid/authorize/?$ ./oauth/openid/authorize.php [L,NC]
+RewriteRule ^oauth/v(\d+)/openid/userinfo/?$ ./oauth/openid/userinfo.php [L,NC]
+
+# WHMCS Custom Pages & Route URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+# ======================================================================
+# Faridpur Web Host - Performance: Gzip Compression & Browser Caching
+# ======================================================================
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/x-javascript application/json application/xml image/svg+xml font/ttf font/otf font/woff font/woff2
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType application/x-javascript "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 6 months"
+    ExpiresByType image/png "access plus 6 months"
+    ExpiresByType image/gif "access plus 6 months"
+    ExpiresByType image/webp "access plus 6 months"
+    ExpiresByType image/svg+xml "access plus 6 months"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|jpg|jpeg|png|gif|webp|svg|woff|woff2|ico)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    Header set Connection keep-alive
+</IfModule>
+
+# ======================================================================
+# Faridpur Web Host - Safe LiteSpeed Public Cache (Guest Static/Landing)
+# ======================================================================
+<IfModule LiteSpeed>
+    CacheLookup on
+    RewriteEngine On
+    # Never cache POST, logged-in WHMCS sessions, cart, clientarea, login, admin
+    RewriteCond %{REQUEST_METHOD} !^GET$ [OR]
+    RewriteCond %{REQUEST_URI} ^/(admin|cart|clientarea|login|register|dologin|logout|pwreset|kyc|submitticket|supporttickets|viewinvoice|filemanager_api|cloud_api) [NC,OR]
+    RewriteCond %{QUERY_STRING} (a=|action=|rp=/login|rp=/account|rp=/user) [NC]
+    RewriteRule .* - [E=Cache-Control:no-cache]
+</IfModule>
+
+# Block public access to .git metadata
+RedirectMatch 404 /\.git

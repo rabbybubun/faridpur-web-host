@@ -1,0 +1,26 @@
+{
+    "timestamp": "2026-12-14 20:30:01 +06",
+    "execution_time_seconds": 0.0043,
+    "results": {
+        "sitemap_xml": {
+            "path": "\/home\/u698961719\/websites\/xbxrhurfY\/public_html\/sitemap.xml",
+            "size": 33128,
+            "status": "updated"
+        },
+        "llms_txt": {
+            "path": "\/home\/u698961719\/websites\/xbxrhurfY\/public_html\/llms.txt",
+            "size": 6604,
+            "status": "updated"
+        },
+        "llms_full_txt": {
+            "path": "\/home\/u698961719\/websites\/xbxrhurfY\/public_html\/llms-full.txt",
+            "size": 11664,
+            "status": "updated"
+        },
+        "well_known_llms": {
+            "path": "\/home\/u698961719\/websites\/xbxrhurfY\/public_html\/.well-known\/llms.txt",
+            "size": 6604,
+            "status": "updated"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 165 50" width="165" height="50">
+  <g transform="translate(10, 10)">
+    <!-- Shield -->
+    <path d="M12 2 L22 6 L22 17 C22 23 12 28 12 28 C12 28 2 23 2 17 L2 6 Z" fill="none" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M7 11 L12 8 L17 11 L17 17 C17 21 12 24 12 24 C12 24 7 21 7 17 Z" fill="#475569"/>
+  </g>
+  <text x="42" y="32" font-family="'Outfit', 'Inter', sans-serif" font-size="18.5" font-weight="900" fill="#1e293b" letter-spacing="-0.2">CPGUARD</text>
+</svg>

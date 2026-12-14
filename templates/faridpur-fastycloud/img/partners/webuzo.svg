@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" width="160" height="50">
+  <g transform="translate(10, 11)">
+    <circle cx="14" cy="14" r="13" fill="none" stroke="#64748b" stroke-width="2"/>
+    <path d="M4 10 Q14 6 24 10" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <path d="M2 14 Q14 11 26 14" fill="none" stroke="#334155" stroke-width="2.5"/>
+    <path d="M4 18 Q14 22 24 18" fill="none" stroke="#64748b" stroke-width="2.5"/>
+  </g>
+  <text x="44" y="27" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#1e293b">webuzo</text>
+  <text x="56" y="38" font-family="'Inter', sans-serif" font-size="8.5" font-weight="500" fill="#94a3b8">by softaculous</text>
+</svg>

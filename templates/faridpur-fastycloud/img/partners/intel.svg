@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50" width="150" height="50">
+  <g transform="translate(15, 6)">
+    <!-- Swirl ring -->
+    <ellipse cx="40" cy="18" rx="36" ry="15" fill="none" stroke="#475569" stroke-width="2.2" transform="rotate(-15 40 18)" stroke-dasharray="140 15"/>
+    <text x="20" y="24" font-family="'Inter', -apple-system, sans-serif" font-size="18" font-weight="700" fill="#1e293b" letter-spacing="-0.5">intel</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /clientarea.php
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /pwreset.php
+Disallow: /dologin.php
+Disallow: /logout.php
+Disallow: /viewinvoice.php
+Disallow: /kyc.php
+Disallow: /email2fa.php
+Disallow: /cart.php?a=confproduct
+Disallow: /cart.php?a=confdomains
+Disallow: /cart.php?a=checkout
+Disallow: /cart.php?a=view
+Disallow: /*?currency=
+Disallow: /*&currency=
+Disallow: /*?language=
+Disallow: /*&language=
+
+Sitemap: https://faridpurwebhost.com/sitemap.xml

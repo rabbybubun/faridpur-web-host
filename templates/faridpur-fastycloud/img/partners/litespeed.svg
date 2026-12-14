@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" width="160" height="50">
+  <g transform="translate(10, 14)">
+    <path d="M7 2 L0 11 L7 20 L11 15 L6 11 L11 7 Z" fill="#334155"/>
+    <path d="M12 2 L19 11 L12 20 L8 15 L13 11 L8 7 Z" fill="#64748b"/>
+  </g>
+  <text x="36" y="32" font-family="'Outfit', 'Inter', sans-serif" font-size="16.5" font-weight="800" fill="#1e293b" letter-spacing="0.5">LITESPEED</text>
+</svg>

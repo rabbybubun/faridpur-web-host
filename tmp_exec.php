@@ -1,0 +1,2 @@
+<?php
+require configuration.php; $pdo = new PDO(mysql:host= . $db_host . ;dbname= . $db_name, $db_username, $db_password); foreach($pdo->query(SELECT setting, value FROM tblconfiguration WHERE setting LIKE "%Captcha%") as $row) { echo $row[setting] .  =>  . $row[value] . PHP_EOL; }

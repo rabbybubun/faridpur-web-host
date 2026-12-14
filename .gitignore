@@ -1,0 +1,29 @@
+# Secrets & Credentials
+configuration.php
+custom_core/hostinger_accounts.json
+custom_core/registrars.json
+custom_core/settings.json
+custom_core/2fa_store.json
+custom_core/turnstile_secret.php
+.env
+*.pem
+*.key
+
+# Heavy Third-Party / Cache / Runtime Directories
+vendor/
+templates_c/
+attachments/
+downloads/
+phpmyadmin/
+webmail/
+
+# Logs, Backups & Temp
+error_log
+php_errorlog
+*.log
+*.sql
+*.zip
+*.tar.gz
+*.bak*
+*.old
+*.tmp

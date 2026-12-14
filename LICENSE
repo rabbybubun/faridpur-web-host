@@ -1,0 +1,42 @@
+UddoktaPay Proprietary License
+
+Copyright (c) 2026 UddoktaPay. All rights reserved.
+
+TERMS AND CONDITIONS
+
+1. GRANT OF LICENSE
+   This software and associated documentation files (the "Software") are licensed,
+   not sold. UddoktaPay grants authorized customers a non-exclusive, non-transferable
+   license to use this Software solely for integrating UddoktaPay payment gateway
+   services with WHMCS.
+
+2. RESTRICTIONS
+   You may NOT:
+   - Redistribute, resell, sublicense, or provide this Software to third parties
+   - Use this Software without an active UddoktaPay merchant account
+   - Modify, reverse engineer, or create derivative works for distribution
+   - Remove or alter any proprietary notices or labels on the Software
+   - Use this Software to provide payment gateway services to your own customers
+
+3. AUTHORIZED USE
+   This Software is exclusively for use by authorized UddoktaPay customers with
+   a valid merchant account. Unauthorized use, distribution, or redistribution
+   is strictly prohibited and may result in legal action.
+
+4. TERMINATION
+   This license terminates automatically if you violate any of these terms or
+   if your UddoktaPay merchant account is terminated.
+
+5. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL UDDOKTAPAY BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+
+For licensing inquiries, contact: support@uddoktapay.com
+Website: https://uddoktapay.com
